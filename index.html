@@ -1,62 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9DG75C04DY"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-9DG75C04DY');
-</script>
+<head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Sharazi Traveller</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Anton&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
 body{background:#0a0e1a;color:#fff;overflow-x:hidden}
-header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);backdrop-filter:blur(12px);z-index:1000;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b}
+header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);z-index:1000;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b}
 .logo{display:flex;gap:8px;align-items:center;font-weight:800;font-size:19px}
-.logo-circle{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#ff5a1f,#ff8c42);display:flex;align-items:center;justify-content:center;font-weight:800}
+.logo-circle{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#ff5a1f,#ff8c42);display:flex;align-items:center;justify-content:center}
 .hero{background:linear-gradient(180deg,rgba(10,14,26,.1),rgba(10,14,26,.9)),url('IMG_8133.jpeg') center/cover;min-height:92vh;display:flex;align-items:center;padding:50px 5%}
 .hero h1{font-family:Anton,sans-serif;font-size:68px;line-height:.9}
-.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:420px;margin-top:24px}
-.stat-box{background:rgba(20,27,46,.8);border:1px solid #1e293b;padding:18px;border-radius:16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.stat-box-book{background:rgba(20,27,46,.9);border:1.5px solid #ff5a1f;padding:18px;border-radius:16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .btn-primary{padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;font-size:13px;background:#ff5a1f;color:#fff}
 .sec{padding:70px 5%}.light{background:#f8fafc;color:#1e293b}.dark{background:#0a0e1a;color:#fff}.gray{background:#f1f5f9;color:#0a0e1a}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;max-width:1180px;margin:auto}
-.card{background:#fff;border-radius:18px;overflow:hidden;color:#1e293b;box-shadow:0 4px 20px rgba(0,0,0,.06);border:1px solid #e2e8f0;transition:.4s;scroll-margin-top:90px}
-.card:hover{transform:translateY(-6px)}
-.card img{width:100%;height:230px;object-fit:cover;display:block;background:#0a0e1a}
+.card{background:#fff;border-radius:18px;overflow:hidden;color:#1e293b;box-shadow:0 4px 20px rgba(0,0,0,.06);border:1px solid #e2e8f0;scroll-margin-top:90px}
+.card img{width:100%;height:230px;object-fit:cover;display:block}
 .card-body{padding:14px 16px}
-.tour-card{background:rgba(20,27,46,.9);border:1px solid #1e293b;border-radius:18px;padding:22px;color:#fff;position:relative}
-.tour-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,#ff5a1f,#ff8c42)}
+.tour-card{background:rgba(20,27,46,.9);border:1px solid #1e293b;border-radius:18px;padding:22px;color:#fff}
 .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;max-width:1180px;margin:auto}
 .gallery-grid img{width:100%;height:180px;object-fit:cover;border-radius:12px}
 .side-menu{position:fixed;top:0;right:-100%;width:320px;height:100%;background:#0a0e1a;z-index:2000;transition:.4s;display:flex;flex-direction:column}
 .side-menu.open{right:0}
 .menu-header{padding:20px 24px;border-bottom:1px solid #1e293b;display:flex;justify-content:space-between;align-items:center}
 .menu-links{flex:1;padding:12px 0;overflow-y:auto}
-.menu-links a{display:flex;gap:14px;padding:18px 26px;color:#e2e8f0;text-decoration:none;font-weight:600;font-size:15px;border-left:3px solid transparent;cursor:pointer}
-.menu-links a:hover{background:rgba(30,41,59,.6);border-left-color:#ff5a1f}
+.menu-links a{display:flex;gap:14px;padding:18px 26px;color:#e2e8f0;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer}
+.menu-links a:hover{background:rgba(30,41,59,.6)}
 .menu-footer{padding:20px 24px;border-top:1px solid #1e293b}
-.menu-footer .contact-btn{display:block;background:linear-gradient(135deg,#ff5a1f,#ff8c42);color:#fff;text-align:center;padding:13px;border-radius:30px;text-decoration:none;font-weight:700;margin-top:14px}
+.menu-footer .contact-btn{display:block;background:#ff5a1f;color:#fff;text-align:center;padding:13px;border-radius:30px;text-decoration:none;font-weight:700;margin-top:14px}
 .close-btn{font-size:28px;cursor:pointer;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#1e293b;color:#cbd5e1}
 .overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:1500;display:none}
 .overlay.show{display:block}
-.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px}
-.mission-card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.06);border-left:4px solid #ff5a1f}
-.vision-card{background:#0a0e1a;border-radius:18px;padding:24px;color:#fff}
-.social-icon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:18px;transition:.3s}
-.social-icon:hover{transform:translateY(-3px) scale(1.1)}
 .tour-list{display:none;background:#111a30}
 .tour-list.show{display:block}
 .tour-list a{padding:12px 26px 12px 48px !important;font-size:13px !important;color:#cbd5e1}
 .tour-desc{font-size:13px;color:#475569;line-height:1.8;margin:10px 0}
 .card h3{padding:16px 16px 0;font-size:18px}
 .card p{padding:0 16px}
-.card .btn{display:inline-block;margin:14px 16px 16px;background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;text-decoration:none;font-weight:700;font-size:12px}
+.card .btn{display:inline-block;margin:14px 16px 16px;background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;text-decoration:none;font-weight:700;font-size:12px;cursor:pointer;border:none}
 .card.highlight{border:2px solid #ff5a1f;box-shadow:0 0 0 4px rgba(255,90,31,.25)}
+/* BOOKING POPUP */
+.book-modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.75);z-index:3000;display:none;align-items:center;justify-content:center;padding:16px}
+.book-modal.show{display:flex}
+.book-box{background:#fff;color:#0a0e1a;width:100%;max-width:480px;border-radius:20px;padding:24px;max-height:92vh;overflow-y:auto;position:relative}
+.book-box input,.book-box select,.book-box textarea{width:100%;padding:12px 14px;border:1.5px solid #e2e8f0;border-radius:12px;margin-top:6px;margin-bottom:12px;font-size:14px;outline:none}
+.book-box label{font-size:12px;font-weight:700;color:#334155}
+.book-btn{width:100%;background:#ff5a1f;color:#fff;border:none;padding:14px;border-radius:30px;font-weight:800;font-size:15px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -66,131 +56,105 @@ header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);backdr
 <div class="menu-links">
 <a onclick="goTo('home')">🏠 Home</a>
 <a onclick="goTo('destination')">🏔️ Destination</a>
-<div class="tour-drop">
 <a onclick="toggleTour()">🎒 Tour Packages ▾</a>
 <div class="tour-list" id="tourList">
 <a onclick="goTo('all-tours')">All Tour Packages</a>
-<a onclick="goTo('tour-astore-all')">Astore - All Over - 300k / 750k</a>
-<a onclick="goTo('tour-astore')">Astore Valley - 200k / 450k</a>
-<a onclick="goTo('tour-ghizer-all')">Ghizer - All Over - 300k / 700k</a>
-<a onclick="goTo('tour-ghizer')">Ghizer - 150k / 650k</a>
-<a onclick="goTo('tour-hunza-nagar-all')">Hunza-Nagar All Over - 350k / 800k</a>
-<a onclick="goTo('tour-hunza')">Hunza Valley - 120k / 450k</a>
-<a onclick="goTo('tour-skardu-all')">Skardu - All Over - 600k / 800k</a>
-<a onclick="goTo('tour-haramosh')">Haramosh Valley - 100k / 400k</a>
-<a onclick="goTo('tour-khaltaro')">Khaltaro Valley - 80k / 300k</a>
-<a onclick="goTo('tour-naltar')">Naltar Valley - 50k / 250k</a>
-<a onclick="goTo('tour-nagar')">Nagar Valley - 80k / 350k</a>
-<a onclick="goTo('tour-phander')">Phander Valley - 70k / 300k</a>
-<a onclick="goTo('tour-shigar')">Shigar Valley - 150k / 500k</a>
-<a onclick="goTo('tour-kharmang')">Kharmang Valley - 100k / 400k</a>
-</div>
+<a onclick="goTo('tour-astore-all')">Astore - All Over</a>
+<a onclick="goTo('tour-astore')">Astore Valley</a>
+<a onclick="goTo('tour-ghizer-all')">Ghizer - All Over</a>
+<a onclick="goTo('tour-ghizer')">Ghizer</a>
+<a onclick="goTo('tour-hunza-nagar-all')">Hunza-Nagar All Over</a>
+<a onclick="goTo('tour-hunza')">Hunza Valley</a>
+<a onclick="goTo('tour-skardu-all')">Skardu - All Over</a>
+<a onclick="goTo('tour-haramosh')">Haramosh Valley</a>
+<a onclick="goTo('tour-khaltaro')">Khaltaro Valley</a>
+<a onclick="goTo('tour-naltar')">Naltar Valley</a>
+<a onclick="goTo('tour-nagar')">Nagar Valley</a>
+<a onclick="goTo('tour-phander')">Phander Valley</a>
+<a onclick="goTo('tour-shigar')">Shigar Valley</a>
+<a onclick="goTo('tour-kharmang')">Kharmang Valley</a>
 </div>
 <a onclick="goTo('gallery')">🖼️ Gallery</a>
 <a onclick="goTo('about')">📖 Our Story</a>
-<a onclick="goTo('research')" style="color:#38bdf8 !important;">📚 Research</a>
+<a onclick="goTo('research')">📚 Research</a>
 <a onclick="goTo('contact')">📞 Contact</a>
 </div>
-<div class="menu-footer">
-<div style="margin-bottom:14px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); border-radius:16px; padding:12px;">
-<p style="color:#64748b; font-size:10px; font-weight:700; letter-spacing:2px; margin-bottom:8px; text-align:center;">ACADEMIC PROFILE</p>
-<a onclick="goTo('research')" style="display:block; background:transparent; border:1.5px solid #38bdf8; color:#38bdf8; text-align:center; padding:12px; border-radius:30px; text-decoration:none; font-weight:700; font-size:13px; cursor:pointer;">🎓 My Research Work →</a>
+<div class="menu-footer"><a href="https://wa.me/923498505852" class="contact-btn">WhatsApp: 0349-8505852</a></div>
 </div>
-<a href="https://wa.me/923498505852" class="contact-btn">WhatsApp: 0349-8505852</a></div>
-</div>
+
 <header><div class="logo"><div class="logo-circle">S</div><b>Sharazi</b><span style="color:#ff5a1f"> Traveller</span></div><button style="font-size:28px;background:none;border:none;color:#fff;cursor:pointer" onclick="toggleMenu()">☰</button></header>
 
-<section class="hero" id="home"><div><h1><span style="color:#fff;display:block">SHARAZI</span><span style="color:#ff5a1f;display:block">TRAVELLER</span></h1><a href="https://wa.me/923498505852" class="btn-primary" style="margin-top:22px">Join us Now →</a><div class="stats-grid"><div class="stat-box"><b style="color:#ff5a1f;font-size:28px">15+</b><span style="font-size:11px;color:#cbd5e1">DESTINATIONS</span></div><div class="stat-box"><b style="color:#ff5a1f;font-size:28px">500+</b><span style="font-size:11px;color:#cbd5e1">HAPPY GUESTS</span></div><div class="stat-box"><b style="color:#ff5a1f;font-size:28px">5+</b><span style="font-size:11px;color:#cbd5e1">YEARS</span></div><div class="stat-box-book"><b style="color:#ff5a1f;font-size:14px">BOOK NOW</b><a href="tel:+923498505852" style="color:#ff5a1f;text-decoration:none;font-size:11px;font-weight:700">0349-8505852</a></div></div></div></section>
+<section class="hero" id="home"><div><h1><span style="color:#fff;display:block">SHARAZI</span><span style="color:#ff5a1f;display:block">TRAVELLER</span></h1><a href="https://wa.me/923498505852" class="btn-primary" style="margin-top:22px">Join us Now →</a></div></section>
 
-<section class="sec light" id="destination"><div style="text-align:center;margin-bottom:28px"><p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:2px">DESTINATION</p><h2 style="font-weight:800;font-size:32px;color:#0a0e1a;margin-top:8px">Explore Gilgit-Baltistan</h2></div><div class="cards"><div class="card"><img src="IMG_8133.jpeg"><div class="card-body"><b>Rakaposhi View Point</b></div></div><div class="card"><img src="IMG_3956.jpeg"><div class="card-body"><b>1. Kutwal Valley</b></div></div><div class="card"><img src="IMG_6417.jpeg"><div class="card-body"><b>2. Khaltro Valley</b></div></div><div class="card"><img src="1c065a01-44dc-443b-876a-1e7575b85444.jpeg"><div class="card-body"><b>3. Bagarote Valley</b></div></div><div class="card"><img src="1fd2341b-4958-48d6-b020-52321a9f675e.jpeg"><div class="card-body"><b>4. Hunza Valley</b></div></div><div class="card"><img src="4f2c5298-d284-4c40-ac85-0702ecf2e84f.jpeg"><div class="card-body"><b>5. Nagar Valley</b></div></div><div class="card"><img src="96d54a19-68b3-4490-b8e0-71ad9f2ee871.jpeg"><div class="card-body"><b>6. Skardu Valley</b></div></div><div class="card"><img src="a5c35470-9bb3-4ad4-b1e4-d43612ccee62.jpeg"><div class="card-body"><b>7. Phander Valley</b></div></div><div class="card"><img src="e694ec03-a631-4fc6-a208-a76f8a72cf6a.jpeg"><div class="card-body"><b>8. Naltar Valley</b></div></div><div class="card"><img src="fc33a7ce-08f8-49ec-8191-ede03ca17f3b.jpeg"><div class="card-body"><b>9. Yasin Valley</b></div></div><div class="card"><img src="IMG_7782.jpeg"><div class="card-body"><b>10. Astore Valley</b></div></div><div class="card"><img src="IMG_7781.jpeg"><div class="card-body"><b>11. Kharmang Valley</b></div></div><div class="card"><img src="IMG_7780.jpeg"><div class="card-body"><b>12. Ghanche Valley</b></div></div><div class="card"><img src="IMG_7779.jpeg"><div class="card-body"><b>13. Ishkoman Valley</b></div></div><div class="card"><img src="IMG_7787.jpeg"><div class="card-body"><b>14. Shigar Valley</b></div></div></div></section>
+<section class="sec light" id="destination"><div style="text-align:center;margin-bottom:28px"><p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:2px">DESTINATION</p><h2 style="font-weight:800;font-size:32px">Explore Gilgit-Baltistan</h2></div><div class="cards"><div class="card"><img src="IMG_8133.jpeg"><div class="card-body"><b>Rakaposhi View Point</b></div></div><div class="card"><img src="IMG_3956.jpeg"><div class="card-body"><b>1. Kutwal Valley</b></div></div><div class="card"><img src="IMG_6417.jpeg"><div class="card-body"><b>2. Khaltro Valley</b></div></div><div class="card"><img src="1c065a01-44dc-443b-876a-1e7575b85444.jpeg"><div class="card-body"><b>3. Bagarote Valley</b></div></div><div class="card"><img src="1fd2341b-4958-48d6-b020-52321a9f675e.jpeg"><div class="card-body"><b>4. Hunza Valley</b></div></div><div class="card"><img src="4f2c5298-d284-4c40-ac85-0702ecf2e84f.jpeg"><div class="card-body"><b>5. Nagar Valley</b></div></div></div></section>
 
-<section class="sec dark" id="tours"><div style="text-align:center;margin-bottom:32px"><p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:2px">TOURS PACKAGES</p><h2 style="font-weight:800;font-size:32px;margin-top:8px">Choose Your Adventure</h2></div><div class="cards"><div class="tour-card"><h3>3 Days - Hunza & Nagar</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Altit Baltit | Attabad | Rakaposhi</p><b style="color:#ff5a1f">Rs. 75k /250k person</b></div><div class="tour-card"><h3>5 Days - Skardu & Shigar</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Cold Desert | Shigar Fort | Kharmang</p><b style="color:#ff5a1f">Rs. 70k /220k person</b></div><div class="tour-card"><h3>4 Days - Astore & Fairy Meadows</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Nanga Parbat View | Rama Lake</p><b style="color:#ff5a1f">Rs. 75k /250k person</b></div><div class="tour-card"><h3>6 Days - Ghizer & Phander</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Phander | Yasin | Ishkoman | Naltar</p><b style="color:#ff5a1f">Rs. 75k /310k person</b></div></div></section>
+<section class="sec dark" id="tours"><div style="text-align:center;margin-bottom:32px"><h2 style="font-weight:800;font-size:32px">Choose Your Adventure</h2></div><div class="cards"><div class="tour-card"><h3>3 Days - Hunza & Nagar</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Altit Baltit | Attabad | Rakaposhi</p><b style="color:#ff5a1f">Rs. 75k /250k person</b><br><button class="btn" style="background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;border:none;margin-top:12px;font-weight:700;cursor:pointer" onclick="openBook('3 Days - Hunza & Nagar')">Book This Tour</button></div><div class="tour-card"><h3>5 Days - Skardu & Shigar</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Cold Desert | Shigar Fort | Kharmang</p><b style="color:#ff5a1f">Rs. 70k /220k person</b><br><button class="btn" style="background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;border:none;margin-top:12px;font-weight:700;cursor:pointer" onclick="openBook('5 Days - Skardu & Shigar')">Book This Tour</button></div><div class="tour-card"><h3>4 Days - Astore & Fairy Meadows</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Nanga Parbat View | Rama Lake</p><b style="color:#ff5a1f">Rs. 75k /250k person</b><br><button class="btn" style="background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;border:none;margin-top:12px;font-weight:700;cursor:pointer" onclick="openBook('4 Days - Astore & Fairy Meadows')">Book This Tour</button></div><div class="tour-card"><h3>6 Days - Ghizer & Phander</h3><p style="font-size:13px;color:#94a3b8;margin:10px 0">Phander | Yasin | Ishkoman | Naltar</p><b style="color:#ff5a1f">Rs. 75k /310k person</b><br><button class="btn" style="background:#ff5a1f;color:#fff;padding:10px 20px;border-radius:30px;border:none;margin-top:12px;font-weight:700;cursor:pointer" onclick="openBook('6 Days - Ghizer & Phander')">Book This Tour</button></div></div></section>
 
-<section class="sec light" id="gallery"><div style="text-align:center;margin-bottom:28px"><p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:2px">GALLERY</p><h2 style="font-weight:800;font-size:32px;color:#0a0e1a;margin-top:8px">Real Moments - My Clicks</h2></div><div class="gallery-grid"><img src="IMG_8133.jpeg"><img src="IMG_3956.jpeg"><img src="IMG_6417.jpeg"><img src="1c065a01-44dc-443b-876a-1e7575b85444.jpeg"><img src="1fd2341b-4958-48d6-b020-52321a9f675e.jpeg"><img src="4f2c5298-d284-4c40-ac85-0702ecf2e84f.jpeg"><img src="96d54a19-68b3-4490-b8e0-71ad9f2ee871.jpeg"><img src="a5c35470-9bb3-4ad4-b1e4-d43612ccee62.jpeg"><img src="e694ec03-a631-4fc6-a208-a76f8a72cf6a.jpeg"><img src="fc33a7ce-08f8-49ec-8191-ede03ca17f3b.jpeg"><img src="IMG_7782.jpeg"><img src="IMG_7781.jpeg"><img src="IMG_7780.jpeg"><img src="IMG_7779.jpeg"><img src="IMG_7787.jpeg"></div></section>
+<section class="sec light" id="gallery"><div style="text-align:center;margin-bottom:28px"><h2 style="font-weight:800;font-size:32px">Real Moments - My Clicks</h2></div><div class="gallery-grid"><img src="IMG_8133.jpeg"><img src="IMG_3956.jpeg"><img src="IMG_6417.jpeg"><img src="1c065a01-44dc-443b-876a-1e7575b85444.jpeg"><img src="1fd2341b-4958-48d6-b020-52321a9f675e.jpeg"><img src="4f2c5298-d284-4c40-ac85-0702ecf2e84f.jpeg"></div></section>
 
-<section class="sec gray" id="about"><div style="max-width:1000px;margin:auto"><div style="text-align:center;margin-bottom:42px"><p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:3px">OUR STORY</p><h2 style="font-weight:800;font-size:36px;line-height:1.1;margin-top:10px;color:#0a0e1a">Born in the Mountains,<br>Built for Adventure</h2><p style="color:#64748b;font-weight:600;margin-top:12px">Kutwal Valley and Haramosh Peak</p></div><div class="story-grid"><div><h3 style="font-weight:800;font-size:21px;margin-bottom:14px;color:#0a0e1a">🏔️ Company Story</h3><p style="color:#334155;line-height:1.9;font-size:14px"><b>Sharazi Traveller was founded in Gilgit-Baltistan by Sharazi (Founder & Trip Manager).</b> Based in <b>Danyore, Gilgit</b>, we specialize in customized tours and focus on <b>sustainable tourism</b> — authentic experiences in Karakoram, Hindukush, and Himalayas.<br><br>Today we lead <b>family tours, festival journeys, and treks across Fairy Meadows, Hunza, Skardu, Khaplu, Shimshal, Darel, and Kalash</b> — always with local expertise, safety & sustainability.</p></div><div style="display:flex;flex-direction:column;gap:20px"><div class="mission-card"><h4 style="font-weight:800;font-size:16px">🎯 Our Mission</h4><p style="color:#475569;line-height:1.7;font-size:13px;margin-top:10px">To share the unparalleled beauty of Gilgit-Baltistan with travelers worldwide through safe, sustainable, and deeply authentic adventure experiences led by local experts.</p></div><div class="vision-card"><h4 style="font-weight:800;font-size:16px;color:#ff5a1f">👁️ Our Vision</h4><p style="color:#cbd5e1;line-height:1.7;font-size:13px;margin-top:10px">To establish Pakistan's northern areas as a premier global adventure destination — where world-class expeditions meet warm Balti hospitality and leave positive impact on local communities.</p></div></div></div><div style="text-align:center;margin-top:44px;padding-top:28px;border-top:1px solid #cbd5e1"><p style="font-style:italic;color:#475569">Mountains are not just to be seen, they are to be felt</p><p style="font-weight:800;color:#0a0e1a;margin-top:10px">- Sharazi, Founder & Trip Manager</p></div></div></section>
+<section class="sec gray" id="about"><div style="max-width:1000px;margin:auto;text-align:center"><h2 style="font-weight:800;font-size:32px">Born in the Mountains, Built for Adventure</h2><p style="color:#64748b;margin-top:12px">Kutwal Valley and Haramosh Peak - Sharazi Traveller was founded in Gilgit-Baltistan by Sharazi, based in Danyore, Gilgit. We specialize in customized tours and sustainable tourism.</p></div></section>
 
-<section class="sec" id="research" style="background:#f0f9ff; color:#0a0e1a; border-top:4px solid #38bdf8;">
-<div style="max-width:1000px;margin:auto">
-<div style="text-align:center;margin-bottom:36px">
-<p style="color:#0284c7;font-weight:700;font-size:12px;letter-spacing:3px">ACADEMIC PROFILE</p>
-<h2 style="font-weight:800;font-size:30px;line-height:1.2;margin-top:10px;color:#0a0e1a">Hi, I'm Sharazi Traveller 👋<br><span style="color:#0284c7; font-size:18px;">MS Strategic Studies | IR & Political Science Researcher</span></h2>
-</div>
-<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px;">
-<div style="background:#fff; border-radius:18px; padding:24px; box-shadow:0 4px 20px rgba(0,0,0,.06); border-left:4px solid #38bdf8;">
-<h3 style="font-weight:800;">🎓 Research Focus</h3>
-<p style="color:#475569; font-size:13px; line-height:1.8; margin-top:10px;">Geopolitics of Gilgit-Baltistan, Security & Strategic Studies, CPEC, Himalayan Region, and International Relations. Connecting local perspectives with global strategic discourse.</p>
-</div>
-<div style="background:#0a0e1a; border-radius:18px; padding:24px; color:#fff;">
-<h3 style="font-weight:800; color:#38bdf8;">📄 Publications</h3>
-<p style="color:#cbd5e1; font-size:13px; line-height:1.8; margin-top:10px;">Available for academic collaborations and research consultancy on GB affairs.</p>
-<a href="mailto:alisharazk114@gmail.com?subject=Research" style="display:inline-block; margin-top:16px; background:#38bdf8; color:#0a0e1a; padding:10px 20px; border-radius:30px; text-decoration:none; font-weight:700; font-size:12px;">Collaborate →</a>
-</div>
-</div>
-</div>
-</section>
+<section class="sec" id="research" style="background:#f0f9ff;color:#0a0e1a"><div style="max-width:1000px;margin:auto;text-align:center"><h2 style="font-weight:800;font-size:28px">Hi, I'm Sharazi Traveller 👋</h2><p style="margin-top:10px">MS Strategic Studies | IR & Political Science Researcher - Geopolitics of Gilgit-Baltistan, CPEC, Security & Strategic Studies</p></div></section>
 
 <section class="sec" id="all-tours" style="background:#f8fafc;color:#0a0e1a">
-<h2 style="text-align:center;font-weight:800;font-size:30px">Our Tours</h2>
-<p class="lead" style="text-align:center;color:#64748b;margin:10px 0 28px">Explore the best tours of Gilgit-Baltistan - choose your package.</p>
+<h2 style="text-align:center;font-weight:800;font-size:30px">Our Tours</h2><p style="text-align:center;color:#64748b;margin:10px 0 28px">Explore the best tours of Gilgit-Baltistan - choose your package.</p>
 <div class="cards">
-
-<article class="card" id="tour-astore-all"><h3>Astore - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 750k</strong></p><p class="tour-desc">Astore is one of the most beautiful and peaceful regions of Gilgit-Baltistan, located in the shadow of Nanga Parbat. This tour covers Fairy Meadows, Rama Lake, Deosai Plains, Minimarg and Chillam. Green valleys, snow-capped peaks, blue lakes and cool fresh air make this journey truly unforgettable. Perfect for both family and adventure lovers.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-astore"><h3>Astore Valley</h3><p>7 Days</p><p><strong>Price: 200k / 450k</strong></p><p class="tour-desc">Astore Valley is famous for its natural beauty, sweet water springs and close views of Nanga Parbat. Here you will visit Rama Valley, Rupal Face and Tarishing village. Simple people, local food and a peaceful environment make this valley very special. Best for those who want a short and relaxing tour.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-ghizer-all"><h3>Ghizer - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 700k</strong></p><p class="tour-desc">Ghizer is the greenest district of Gilgit-Baltistan, home to Phander, Yasin, Ishkoman and Gupis. Blue lakes, tall trees, flower-filled valleys and the famous Shandur Polo Festival make this tour truly special. This tour is for those who want to explore complete Ghizer with comfort and peace.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-ghizer"><h3>Ghizer</h3><p>7 Days</p><p><strong>Price: 150k / 650k</strong></p><p class="tour-desc">This 7-day Ghizer tour revolves around Phander Lake and Yasin Valley. The blue water of Phander, old forts of Yasin and hospitable people make this tour very charming. Just a few hours from Gilgit, this paradise gives you peace away from city noise. Ideal for photography and family tours.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-hunza-nagar-all"><h3>Hunza-Nagar - All Over</h3><p>15 Days</p><p><strong>Price: 350k / 800k</strong></p><p class="tour-desc">Hunza and Nagar are the pride of the Karakoram. This tour includes Karimabad, Altit-Baltit Fort, Attabad Lake, Passu Cones, Hussaini Bridge, Rakaposhi View Point and Hopar Glacier. The world's most beautiful valleys, apricot orchards and 1000 years of history make this tour complete. No.1 choice for honeymoon and family.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-hunza"><h3>Hunza Valley</h3><p>7 Days</p><p><strong>Price: 120k / 450k</strong></p><p class="tour-desc">Hunza Valley is called the Paradise of Pakistan. Its people are known as some of the longest-living people in the world. The turquoise water of Attabad Lake, Passu Cones, sunset from Eagle's Nest and old streets of Karimabad win every traveler's heart. Everyone should visit Hunza once in life.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-skardu-all"><h3>Skardu - All Over</h3><p>15 Days</p><p><strong>Price: 600k / 800k</strong></p><p class="tour-desc">Skardu is the heart of Baltistan, where you will find K2, Shangrila Lake, Upper Kachura, Cold Desert, Shigar Fort, Khaplu and Deosai. Here snow, desert, lakes and 8000-meter peaks meet at one place. This is the best tour in the world for adventure, trekking and photography lovers.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-haramosh"><h3>Haramosh Valley</h3><p>7 Days</p><p><strong>Price: 100k / 400k</strong></p><p class="tour-desc">Haramosh Valley is very close to Gilgit, at the foot of Kutwal Valley and Haramosh Peak (7409m). This is my own valley, still free from crowds. Kutwal Lake, Khaltaro Lake, alpine meadows and glaciers make it a paradise for trekking. Best for those who want to see real and hidden beauty.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-khaltaro"><h3>Khaltaro Valley</h3><p>5 Days</p><p><strong>Price: 80k / 300k</strong></p><p class="tour-desc">Khaltaro Valley is a small paradise inside Haramosh. Here you will find the blue water of Khaltaro Lake, snow-capped peaks and green meadows. This valley is still hidden from tourists, so here you get peace and nature in its original form. A hidden gem for trekking and camping lovers.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-naltar"><h3>Naltar Valley</h3><p>3 Days</p><p><strong>Price: 50k / 250k</strong></p><p class="tour-desc">Naltar Valley is only 2 hours from Gilgit and is famous for its 3 colorful lakes - Satrangi Lake, Blue Lake and Pari Lake. Ski slope, pine forests and cool air are amazing in both summer and winter. This is the cheapest and most beautiful package for a short tour.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-nagar"><h3>Nagar Valley</h3><p>5 Days</p><p><strong>Price: 80k / 350k</strong></p><p class="tour-desc">Nagar Valley lies in the shadow of Rakaposhi (7788m) and is also called the Valley of Rakaposhi. Here you will visit Hopar Glacier, Hopper Valley, Minapin and Rakaposhi Base Camp. Hospitality of Nagar people and apricot and cherry orchards make this tour sweet. The sunset of Nagar is considered one of the most beautiful in the world.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-phander"><h3>Phander Valley</h3><p>4 Days</p><p><strong>Price: 70k / 300k</strong></p><p class="tour-desc">Phander Valley is called the most beautiful small valley of Gilgit-Baltistan. The blue and green water of Phander Lake, trout fish and trees on its banks make it look like a picture. Its silence, clean air and taste of trout fish are never forgotten. A paradise for honeymoon and peace lovers.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-shigar"><h3>Shigar Valley</h3><p>7 Days</p><p><strong>Price: 150k / 500k</strong></p><p class="tour-desc">Shigar Valley is the historical valley of Baltistan, home to 400-year-old Shigar Fort, Amburiq Mosque and Cold Desert. The route to K2 Base Camp starts from here. Apricot orchards, clean river and Balti culture make this tour a perfect blend of history and nature. Amazing for culture lovers.</p><a class="btn" href="#contact">Book Now</a></article>
-
-<article class="card" id="tour-kharmang"><h3>Kharmang Valley</h3><p>5 Days</p><p><strong>Price: 100k / 400k</strong></p><p class="tour-desc">Kharmang Valley is located near Skardu, on the bank of Indus River. Here you will find Manthoka Waterfall, Kharmang Fort and green fields. This valley is known for its peace, simple life and natural views. Best for those who want to see real Balti village life away from crowds.</p><a class="btn" href="#contact">Book Now</a></article>
-
+<article class="card" id="tour-astore-all"><h3>Astore - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 750k</strong></p><p class="tour-desc">Astore is one of the most beautiful and peaceful regions of Gilgit-Baltistan, located in the shadow of Nanga Parbat. This tour covers Fairy Meadows, Rama Lake, Deosai Plains, Minimarg and Chillam. Green valleys, snow-capped peaks, blue lakes and cool fresh air make this journey truly unforgettable.</p><button class="btn" onclick="openBook('Astore - All Over - 15 Days - Price: 300k / 750k')">Book Now</button></article>
+<article class="card" id="tour-astore"><h3>Astore Valley</h3><p>7 Days</p><p><strong>Price: 200k / 450k</strong></p><p class="tour-desc">Astore Valley is famous for its natural beauty, sweet water springs and close views of Nanga Parbat. Here you will visit Rama Valley, Rupal Face and Tarishing village. Simple people, local food and a peaceful environment make this valley very special.</p><button class="btn" onclick="openBook('Astore Valley - 7 Days - Price: 200k / 450k')">Book Now</button></article>
+<article class="card" id="tour-ghizer-all"><h3>Ghizer - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 700k</strong></p><p class="tour-desc">Ghizer is the greenest district of Gilgit-Baltistan, home to Phander, Yasin, Ishkoman and Gupis. Blue lakes, tall trees, flower-filled valleys and the famous Shandur Polo Festival make this tour truly special.</p><button class="btn" onclick="openBook('Ghizer - All Over - 15 Days - Price: 300k / 700k')">Book Now</button></article>
+<article class="card" id="tour-ghizer"><h3>Ghizer</h3><p>7 Days</p><p><strong>Price: 150k / 650k</strong></p><p class="tour-desc">This 7-day Ghizer tour revolves around Phander Lake and Yasin Valley. The blue water of Phander, old forts of Yasin and hospitable people make this tour very charming.</p><button class="btn" onclick="openBook('Ghizer - 7 Days - Price: 150k / 650k')">Book Now</button></article>
+<article class="card" id="tour-hunza-nagar-all"><h3>Hunza-Nagar - All Over</h3><p>15 Days</p><p><strong>Price: 350k / 800k</strong></p><p class="tour-desc">Hunza and Nagar are the pride of the Karakoram. This tour includes Karimabad, Altit-Baltit Fort, Attabad Lake, Passu Cones, Hussaini Bridge, Rakaposhi View Point and Hopar Glacier.</p><button class="btn" onclick="openBook('Hunza-Nagar All Over - 15 Days - Price: 350k / 800k')">Book Now</button></article>
+<article class="card" id="tour-hunza"><h3>Hunza Valley</h3><p>7 Days</p><p><strong>Price: 120k / 450k</strong></p><p class="tour-desc">Hunza Valley is called the Paradise of Pakistan. The turquoise water of Attabad Lake, Passu Cones, sunset from Eagle's Nest and old streets of Karimabad win every traveler's heart.</p><button class="btn" onclick="openBook('Hunza Valley - 7 Days - Price: 120k / 450k')">Book Now</button></article>
+<article class="card" id="tour-skardu-all"><h3>Skardu - All Over</h3><p>15 Days</p><p><strong>Price: 600k / 800k</strong></p><p class="tour-desc">Skardu is the heart of Baltistan, where you will find K2, Shangrila Lake, Upper Kachura, Cold Desert, Shigar Fort, Khaplu and Deosai.</p><button class="btn" onclick="openBook('Skardu - All Over - 15 Days - Price: 600k / 800k')">Book Now</button></article>
+<article class="card" id="tour-haramosh"><h3>Haramosh Valley</h3><p>7 Days</p><p><strong>Price: 100k / 400k</strong></p><p class="tour-desc">Haramosh Valley is very close to Gilgit, at the foot of Kutwal Valley and Haramosh Peak (7409m). Kutwal Lake, Khaltaro Lake, alpine meadows and glaciers make it a paradise for trekking.</p><button class="btn" onclick="openBook('Haramosh Valley - 7 Days - Price: 100k / 400k')">Book Now</button></article>
+<article class="card" id="tour-khaltaro"><h3>Khaltaro Valley</h3><p>5 Days</p><p><strong>Price: 80k / 300k</strong></p><p class="tour-desc">Khaltaro Valley is a small paradise inside Haramosh. Here you will find the blue water of Khaltaro Lake, snow-capped peaks and green meadows.</p><button class="btn" onclick="openBook('Khaltaro Valley - 5 Days - Price: 80k / 300k')">Book Now</button></article>
+<article class="card" id="tour-naltar"><h3>Naltar Valley</h3><p>3 Days</p><p><strong>Price: 50k / 250k</strong></p><p class="tour-desc">Naltar Valley is only 2 hours from Gilgit and is famous for its 3 colorful lakes - Satrangi Lake, Blue Lake and Pari Lake.</p><button class="btn" onclick="openBook('Naltar Valley - 3 Days - Price: 50k / 250k')">Book Now</button></article>
+<article class="card" id="tour-nagar"><h3>Nagar Valley</h3><p>5 Days</p><p><strong>Price: 80k / 350k</strong></p><p class="tour-desc">Nagar Valley lies in the shadow of Rakaposhi (7788m). Here you will visit Hopar Glacier, Hopper Valley, Minapin and Rakaposhi Base Camp.</p><button class="btn" onclick="openBook('Nagar Valley - 5 Days - Price: 80k / 350k')">Book Now</button></article>
+<article class="card" id="tour-phander"><h3>Phander Valley</h3><p>4 Days</p><p><strong>Price: 70k / 300k</strong></p><p class="tour-desc">Phander Valley is called the most beautiful small valley of Gilgit-Baltistan. The blue and green water of Phander Lake, trout fish and trees on its banks make it look like a picture.</p><button class="btn" onclick="openBook('Phander Valley - 4 Days - Price: 70k / 300k')">Book Now</button></article>
+<article class="card" id="tour-shigar"><h3>Shigar Valley</h3><p>7 Days</p><p><strong>Price: 150k / 500k</strong></p><p class="tour-desc">Shigar Valley is the historical valley of Baltistan, home to 400-year-old Shigar Fort, Amburiq Mosque and Cold Desert.</p><button class="btn" onclick="openBook('Shigar Valley - 7 Days - Price: 150k / 500k')">Book Now</button></article>
+<article class="card" id="tour-kharmang"><h3>Kharmang Valley</h3><p>5 Days</p><p><strong>Price: 100k / 400k</strong></p><p class="tour-desc">Kharmang Valley is located near Skardu, on the bank of Indus River. Here you will find Manthoka Waterfall, Kharmang Fort and green fields.</p><button class="btn" onclick="openBook('Kharmang Valley - 5 Days - Price: 100k / 400k')">Book Now</button></article>
 </div>
 </section>
 
-<section class="sec dark" id="contact">
-<div style="max-width:640px;margin:auto;text-align:center">
-<p style="color:#ff5a1f;font-weight:700;font-size:12px;letter-spacing:2px">CONTACT</p>
-<h2 style="font-weight:800;font-size:32px;margin-top:10px">Contact & Booking</h2>
-<div style="background:rgba(20,27,46,.9);border:1px solid #1e293b;border-radius:20px;padding:28px;margin-top:24px">
-<p style="font-size:14px">📱 <b>WhatsApp:</b> <a href="https://wa.me/923498505852" style="color:#ff5a1f;text-decoration:none">0349-8505852</a></p>
-<p style="font-size:14px">✉️ <b>Email:</b> <a href="mailto:alisharazk114@gmail.com" style="color:#ff5a1f;text-decoration:none">alisharazk114@gmail.com</a></p>
-<div style="margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-<a href="https://wa.me/923498505852" style="background:linear-gradient(135deg,#ff5a1f,#ff8c42);color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:700;font-size:13px">WhatsApp Now →</a>
-</div>
-</div>
-</div>
-</section>
+<section class="sec dark" id="contact"><div style="max-width:640px;margin:auto;text-align:center"><h2 style="font-weight:800;font-size:32px">Contact & Booking</h2><p style="margin-top:14px">📱 WhatsApp: <a href="https://wa.me/923498505852" style="color:#ff5a1f">0349-8505852</a></p><p>✉️ Email: alisharazk114@gmail.com</p></div></section>
 
-<footer style="text-align:center;padding:32px 5% 24px;background:#050814;border-top:1px solid #1e293b">
-<p style="color:#fff;font-weight:800;font-size:16px">Sharazi Traveller</p>
-<p style="color:#64748b;font-size:12px;margin-top:8px">Danyore, Gilgit-Baltistan | MS Strategic Studies Researcher © 2026</p>
-<div style="display:flex;gap:12px;justify-content:center;margin-top:20px">
-<a href="https://instagram.com/sharazi.traveller" target="_blank" class="social-icon" style="background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff">📸</a>
-<a href="https://facebook.com/sharazitraveller" target="_blank" class="social-icon" style="background:#1877f2;color:#fff">f</a>
-<a href="https://wa.me/923498505852" target="_blank" class="social-icon" style="background:#25d366;color:#fff">W</a>
+<!-- BOOKING FORM POPUP -->
+<div class="book-modal" id="bookModal">
+<div class="book-box">
+<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-size:20px">Book This Tour</h3><span onclick="closeBook()" style="font-size:28px;cursor:pointer">×</span></div>
+<p style="font-size:12px;color:#64748b;margin:6px 0 16px">Fill this form - your details will come directly to us on WhatsApp.</p>
+<label>Selected Tour</label><input type="text" id="bTour" readonly style="background:#f1f5f9;font-weight:700">
+<label>Full Name *</label><input type="text" id="bName" placeholder="Your full name">
+<label>Email</label><input type="email" id="bEmail" placeholder="Your email">
+<label>Phone Number *</label><input type="tel" id="bPhone" placeholder="03XX-XXXXXXX">
+<label>Preferred Date *</label><input type="date" id="bDate">
+<label>Number of Guests</label><select id="bGuests"><option>1 Person</option><option>2 Persons</option><option>3-5 Persons</option><option>6-10 Persons</option><option>10+ Persons / Group</option></select>
+<label>Message</label><textarea id="bMsg" rows="3" placeholder="Any special request?"></textarea>
+<button class="book-btn" onclick="sendBooking()">Request Booking → Send on WhatsApp</button>
+<p style="font-size:11px;color:#94a3b8;text-align:center;margin-top:10px">On click, WhatsApp will open with your full details.</p>
 </div>
 </div>
-</footer>
 
-<script>function toggleMenu(){var m=document.getElementById('sideMenu');var o=document.getElementById('overlay');m.classList.toggle('open');o.classList.toggle('show');}function toggleTour(){document.getElementById('tourList').classList.toggle('show');}function goTo(id){toggleMenu();setTimeout(()=>{var el=document.getElementById(id);if(!el)return;document.querySelectorAll('.card').forEach(c=>c.classList.remove('highlight'));if(el.classList&&el.classList.contains('card')){el.classList.add('highlight');}el.scrollIntoView({behavior:'smooth',block:'center'});},350);}</script>
+<script>
+function toggleMenu(){var m=document.getElementById('sideMenu');var o=document.getElementById('overlay');m.classList.toggle('open');o.classList.toggle('show');}
+function toggleTour(){document.getElementById('tourList').classList.toggle('show');}
+function goTo(id){toggleMenu();setTimeout(()=>{var el=document.getElementById(id);if(!el)return;document.querySelectorAll('.card').forEach(c=>c.classList.remove('highlight'));if(el.classList&&el.classList.contains('card')){el.classList.add('highlight');}el.scrollIntoView({behavior:'smooth',block:'center'});},350);}
+function openBook(tour){document.getElementById('bTour').value=tour;document.getElementById('bookModal').classList.add('show');}
+function closeBook(){document.getElementById('bookModal').classList.remove('show');}
+function sendBooking(){
+var tour=document.getElementById('bTour').value;
+var name=document.getElementById('bName').value;
+var email=document.getElementById('bEmail').value;
+var phone=document.getElementById('bPhone').value;
+var date=document.getElementById('bDate').value;
+var guests=document.getElementById('bGuests').value;
+var msg=document.getElementById('bMsg').value;
+if(!name||!phone||!date){alert('Please fill Name, Phone and Date');return;}
+var text="*NEW TOUR BOOKING - Sharazi Traveller*%0A%0A*Tour:* "+encodeURIComponent(tour)+"%0A*Name:* "+encodeURIComponent(name)+"%0A*Phone:* "+encodeURIComponent(phone)+"%0A*Email:* "+encodeURIComponent(email)+"%0A*Date:* "+encodeURIComponent(date)+"%0A*Guests:* "+encodeURIComponent(guests)+"%0A*Message:* "+encodeURIComponent(msg);
+window.open("https://wa.me/923498505852?text="+text,"_blank");
+closeBook();
+}
+document.getElementById('bookModal').addEventListener('click',function(e){if(e.target===this) closeBook();});
+</script>
 </body>
 </html>
