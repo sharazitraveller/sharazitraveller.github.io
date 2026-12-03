@@ -50,13 +50,43 @@ header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);backdr
 .vision-card{background:#0a0e1a;border-radius:18px;padding:24px;color:#fff}
 .social-icon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:18px;transition:.3s}
 .social-icon:hover{transform:translateY(-3px) scale(1.1)}
+.tour-list{display:none;background:#111a30}
+.tour-list.show{display:block}
+.tour-list a{padding:12px 26px 12px 48px !important;font-size:14px !important;color:#cbd5e1}
 </style>
 </head>
 <body>
 <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
 <div class="side-menu" id="sideMenu">
 <div class="menu-header"><div style="display:flex;gap:8px;align-items:center;font-weight:800"><div class="logo-circle">S</div><b style="color:#fff">Sharazi</b><span style="color:#ff5a1f">Traveller</span></div><div class="close-btn" onclick="toggleMenu()">×</div></div>
-<div class="menu-links"><a onclick="goTo('home')">🏠 Home</a><a onclick="goTo('destination')">🏔️ Destination</a><a onclick="goTo('tours')">🎒 Tours Packages</a><a onclick="goTo('gallery')">🖼️ Gallery</a><a onclick="goTo('about')">📖 Our Story</a><a onclick="goTo('research')" style="color:#38bdf8 !important;">📚 Research</a><a onclick="goTo('contact')">📞 Contact</a></div>
+<div class="menu-links">
+<a onclick="goTo('home')">🏠 Home</a>
+<a onclick="goTo('destination')">🏔️ Destination</a>
+<div class="tour-drop">
+<a onclick="toggleTour()">🎒 Tour Packages ▾</a>
+<div class="tour-list" id="tourList">
+<a onclick="goTo('tours')">All Tour Packages</a>
+<a onclick="goTo('tours')">Astore - All Over</a>
+<a onclick="goTo('tours')">Astore Valley</a>
+<a onclick="goTo('tours')">Ghizer - All Over</a>
+<a onclick="goTo('tours')">Ghizer</a>
+<a onclick="goTo('tours')">Hunza-Nagar - All Over</a>
+<a onclick="goTo('tours')">Hunza Valley</a>
+<a onclick="goTo('tours')">Skardu - All Over</a>
+<a onclick="goTo('tours')">Haramosh Valley</a>
+<a onclick="goTo('tours')">Khaltaro Valley</a>
+<a onclick="goTo('tours')">Naltar Valley</a>
+<a onclick="goTo('tours')">Nagar Valley</a>
+<a onclick="goTo('tours')">Phander Valley</a>
+<a onclick="goTo('tours')">Shigar Valley</a>
+<a onclick="goTo('tours')">Kharmang Valley</a>
+</div>
+</div>
+<a onclick="goTo('gallery')">🖼️ Gallery</a>
+<a onclick="goTo('about')">📖 Our Story</a>
+<a onclick="goTo('research')" style="color:#38bdf8 !important;">📚 Research</a>
+<a onclick="goTo('contact')">📞 Contact</a>
+</div>
 <div class="menu-footer">
 <div style="margin-bottom:14px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); border-radius:16px; padding:12px;">
 <p style="color:#64748b; font-size:10px; font-weight:700; letter-spacing:2px; margin-bottom:8px; text-align:center;">ACADEMIC PROFILE</p>
@@ -95,110 +125,24 @@ header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);backdr
 </div>
 </div>
 </section>
-<section class="sec" id="tours">
+<section class="sec" id="all-tours">
 <h2>Our Tours</h2>
 <p class="lead">Gilgit-Baltistan ke tamam behtareen tours - apna package choose karein.</p>
-
 <div class="cards">
-
-<article class="card">
-<h3>Astore - All Over</h3>
-<p>15 Days</p>
-<p><strong>Price: 300k / 750k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Astore Valley</h3>
-<p>7 Days</p>
-<p><strong>Price: 200k / 450k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Ghizer - All Over</h3>
-<p>15 Days</p>
-<p><strong>Price: 300k / 700k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Ghizer</h3>
-<p>7 Days</p>
-<p><strong>Price: 150k / 650k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Hunza-Nagar - All Over</h3>
-<p>15 Days</p>
-<p><strong>Price: 350k / 800k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Hunza Valley</h3>
-<p>7 Days</p>
-<p><strong>Price: 120k / 450k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Skardu - All Over</h3>
-<p>15 Days</p>
-<p><strong>Price: 600k / 800k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Haramosh Valley</h3>
-<p>7 Days</p>
-<p><strong>Price: 100k / 400k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Khaltaro Valley</h3>
-<p>5 Days</p>
-<p><strong>Price: 80k / 300k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Naltar Valley</h3>
-<p>3 Days</p>
-<p><strong>Price: 50k / 250k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Nagar Valley</h3>
-<p>5 Days</p>
-<p><strong>Price: 80k / 350k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Phander Valley</h3>
-<p>4 Days</p>
-<p><strong>Price: 70k / 300k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Shigar Valley</h3>
-<p>7 Days</p>
-<p><strong>Price: 150k / 500k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
-<article class="card">
-<h3>Kharmang Valley</h3>
-<p>5 Days</p>
-<p><strong>Price: 100k / 400k</strong></p>
-<a class="btn" href="#contact">Book Now</a>
-</article>
-
+<article class="card"><h3>Astore - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 750k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Astore Valley</h3><p>7 Days</p><p><strong>Price: 200k / 450k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Ghizer - All Over</h3><p>15 Days</p><p><strong>Price: 300k / 700k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Ghizer</h3><p>7 Days</p><p><strong>Price: 150k / 650k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Hunza-Nagar - All Over</h3><p>15 Days</p><p><strong>Price: 350k / 800k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Hunza Valley</h3><p>7 Days</p><p><strong>Price: 120k / 450k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Skardu - All Over</h3><p>15 Days</p><p><strong>Price: 600k / 800k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Haramosh Valley</h3><p>7 Days</p><p><strong>Price: 100k / 400k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Khaltaro Valley</h3><p>5 Days</p><p><strong>Price: 80k / 300k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Naltar Valley</h3><p>3 Days</p><p><strong>Price: 50k / 250k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Nagar Valley</h3><p>5 Days</p><p><strong>Price: 80k / 350k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Phander Valley</h3><p>4 Days</p><p><strong>Price: 70k / 300k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Shigar Valley</h3><p>7 Days</p><p><strong>Price: 150k / 500k</strong></p><a class="btn" href="#contact">Book Now</a></article>
+<article class="card"><h3>Kharmang Valley</h3><p>5 Days</p><p><strong>Price: 100k / 400k</strong></p><a class="btn" href="#contact">Book Now</a></article>
 </div>
 </section>
 <section class="sec dark" id="contact">
@@ -226,6 +170,6 @@ header{padding:14px 5%;position:sticky;top:0;background:rgba(10,14,26,.9);backdr
 </div>
 </footer>
 
-<script>function toggleMenu(){var m=document.getElementById('sideMenu');var o=document.getElementById('overlay');m.classList.toggle('open');o.classList.toggle('show');}function goTo(id){toggleMenu();setTimeout(()=>{document.getElementById(id).scrollIntoView({behavior:'smooth'});},350);}</script>
+<script>function toggleMenu(){var m=document.getElementById('sideMenu');var o=document.getElementById('overlay');m.classList.toggle('open');o.classList.toggle('show');}function toggleTour(){document.getElementById('tourList').classList.toggle('show');}function goTo(id){toggleMenu();setTimeout(()=>{document.getElementById(id).scrollIntoView({behavior:'smooth'});},350);}</script>
 </body>
 </html>
